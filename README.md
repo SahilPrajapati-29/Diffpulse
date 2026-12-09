@@ -6,7 +6,7 @@
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Neon%20%2F%20Drizzle-4169E1?logo=postgresql&logoColor=white)](https://orm.drizzle.team/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-0F766E.svg)](LICENSE)
 
-> **Live App:** [`https://diffpulse.onrender.com`](https://<your-render-app>.onrender.com) · **Interactive Demo:** [`/demo`](https://<your-render-app>.onrender.com/demo) · **Architecture Docs:** [ARCHITECTURE.md](docs/ARCHITECTURE.md) · **API Reference:** [API.md](docs/API.md)
+> **Live App:** [`https://diffpulse.onrender.com`](https://diffpulse.onrender.com/) · **Interactive Demo:** [`/demo`](https://<your-render-app>.onrender.com/demo) · **Architecture Docs:** [ARCHITECTURE.md](docs/ARCHITECTURE.md) · **API Reference:** [API.md](docs/API.md)
 
 **DiffPulse** is a full-stack public GitHub Pull Request blast-radius and security analyzer for JavaScript and TypeScript codebases. Paste any public GitHub PR URL—no account required—to extract changed AST symbols, trace downstream file and function impact via multi-source BFS, run 12 deterministic security and dependency checks, and optionally generate a scoped Gemini AI logic review.
 
