@@ -1,0 +1,56 @@
+@import "tailwindcss";
+@import "@xyflow/react/dist/style.css";
+
+@layer base {
+  :root {
+    --font-display: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-body: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  }
+
+  html {
+    font-family: var(--font-body);
+    background-color: #0b1217;
+    color: #e6edf3;
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  code, pre, .font-mono {
+    font-family: var(--font-mono);
+  }
+}
+
+/* Refined React Flow dark-slate styling matching DiffPulse surfaces */
+.react-flow__controls {
+  background: #111b22 !important;
+  border: 1px solid #1f2e3a !important;
+  border-radius: 8px !important;
+  box-shadow: none !important;
+  overflow: hidden;
+}
+
+.react-flow__controls-button {
+  background: #111b22 !important;
+  border-bottom: 1px solid #1f2e3a !important;
+  fill: #9fb1be !important;
+  color: #9fb1be !important;
+}
+
+.react-flow__controls-button:hover {
+  background: #18252e !important;
+  fill: #e6edf3 !important;
+}
+
+.react-flow__minimap {
+  background: #0e171d !important;
+  border: 1px solid #1f2e3a !important;
+  border-radius: 8px !important;
+}
+
+.react-flow__attribution {
+  display: none !important;
+}

@@ -1,0 +1,14 @@
+node_modules/
+dist/
+build/
+coverage/
+.git/
+.gitignore
+.env*
+!.env.example
+.playwright-cli/
+.aistudio/
+docs/
+public/assets/aistudio/
+*.log
+*.tsbuildinfo

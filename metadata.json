@@ -1,0 +1,6 @@
+{
+  "name": "DiffPulse",
+  "description": "Live GitHub pull request blast-radius, deterministic security, dependency audit, and scoped AI review analyzer.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
